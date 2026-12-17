@@ -15,9 +15,12 @@ def block(kind, type_name, local_name):
 
 pet = block("resource", "random_pet", "app_name")
 suffix = block("resource", "random_string", "suffix")
-app_output = block("output", "app_name", "")
-suffix_output = block("output", "app_suffix", "")
-summary_output = block("output", "resource_summary", "")
+app_output = re.search(r'output\\s+"app_name"\\s*{([^}]+)}', source, re.S)
+suffix_output = re.search(r'output\\s+"app_suffix"\\s*{([^}]+)}', source, re.S)
+summary_output = re.search(r'output\\s+"resource_summary"\\s*{(.*?)(?=\\noutput\\s+"|\\Z)', source, re.S)
+app_output = app_output.group(1) if app_output else ""
+suffix_output = suffix_output.group(1) if suffix_output else ""
+summary_output = summary_output.group(1) if summary_output else ""
 
 checks = [
     ("Terraform >= 1.4.0 required", bool(re.search(r'required_version\s*=\s*">=\s*1\.4\.0"', source))),
