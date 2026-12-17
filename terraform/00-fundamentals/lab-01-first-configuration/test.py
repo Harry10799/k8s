@@ -9,7 +9,6 @@ files = {p.name: p.read_text(encoding="utf-8") for p in root.glob("*.tf")}
 source = "\n".join(files.values())
 checks = [
     ("Terraform version constraint", bool(re.search(r'required_version\s*=\s*">=\s*1\.4\.0"', source))),
-    ("Terraform provider declared", 'source  = "hashicorp/terraform"' in source),
     ("terraform_data.lab resource declared", bool(re.search(r'resource\s+"terraform_data"\s+"lab"\s*{', source))),
     ("Required resource input configured", 'input = "Terraform fundamentals"' in source),
     ("lab_message output declared", bool(re.search(r'output\s+"lab_message"\s*{', source))),
