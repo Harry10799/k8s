@@ -1,5 +1,9 @@
 # Providers
 
-Provider requirements, configuration, aliases, and version constraints.
+Providers are plugins that let Terraform manage resources through external APIs and services. This topic covers provider source addresses, version constraints, configuration, aliases, and lock files.
 
-Labs will be added progressively. Each lab will include a task brief, starter configuration, acceptance criteria, and an executable `test.sh` that reports individual PASS/FAIL checks.
+## Labs
+
+- [Lab 03 — Your First Terraform Provider](./lab-03-first-provider/README.md): configure HashiCorp's Random provider and manage a local `random_pet` resource without cloud infrastructure.
+
+Each lab includes a task brief, starter configuration, acceptance criteria, and an executable `test.sh` with individual PASS/FAIL checks.
