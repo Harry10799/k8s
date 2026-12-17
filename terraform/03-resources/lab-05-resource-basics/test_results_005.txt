@@ -21,26 +21,20 @@
 [PASS] random_string uppercase disabled
 [PASS] random_string lowercase enabled
 [PASS] random_string numeric enabled
-[FAIL] app_name output references resource ID
-       Hint: check the corresponding TODO in main.tf and the README.
-[FAIL] app_suffix output references resource result
-       Hint: check the corresponding TODO in main.tf and the README.
-[FAIL] resource_summary output references both resources
-       Hint: check the corresponding TODO in main.tf and the README.
+[PASS] app_name output references resource ID
+[PASS] app_suffix output references resource result
+[PASS] resource_summary output references both resources
 [PASS] Plan contains random_pet.app_name
 [PASS] Plan contains random_string.suffix
 [PASS] Plan includes app_name output
 [PASS] Plan includes app_suffix output
 [PASS] Plan includes resource_summary output
 
-Assertions: 18/21 passed
-[FAIL] Lab acceptance assertions
+Assertions: 21/21 passed
+[PASS] Lab acceptance assertions
 
 ----------------------------------------------
-Total: 7 | Passed: 6 | Failed: 1
+Total: 7 | Passed: 7 | Failed: 0
 
-Failure details:
- - Lab acceptance assertions — Review failed assertions and their hints above.
-
-RESULT: FAILED
+RESULT: SUCCESS
 
