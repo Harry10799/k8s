@@ -1,0 +1,30 @@
+
+===========================================
+ Terraform Lab 03 — Provider Test Results
+===========================================
+[PASS] Terraform CLI installed
+[PASS] Formatting
+[PASS] Provider initialization and download
+[PASS] Configuration validation
+[PASS] Plan generation
+[PASS] Saved plan JSON inspection
+[PASS] Terraform >= 1.4.0 required
+[PASS] Random provider declared
+[PASS] Random provider version constrained to ~> 3.6
+[PASS] Random provider configured
+[PASS] random_pet.demo declared
+[PASS] random_pet length is 2
+[PASS] random_pet separator is hyphen
+[PASS] generated_name output references resource id
+[PASS] Saved plan includes random_pet.demo
+[PASS] Plan contains a recognized resource action
+[PASS] Plan includes generated_name output
+
+Assertions: 11/11 passed
+[PASS] Lab acceptance assertions
+
+-------------------------------------------
+Total: 7 | Passed: 7 | Failed: 0
+
+RESULT: SUCCESS
+
