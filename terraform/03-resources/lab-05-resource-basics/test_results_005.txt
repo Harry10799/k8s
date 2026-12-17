@@ -1,0 +1,46 @@
+
+==============================================
+ Terraform Lab 05 — Resource Basics Test Results
+==============================================
+[PASS] Terraform CLI installed
+[PASS] Formatting
+[PASS] Provider initialization
+[PASS] Configuration validation
+[PASS] Plan generation
+[PASS] Saved plan JSON
+[PASS] Terraform >= 1.4.0 required
+[PASS] hashicorp/random provider declared
+[PASS] Random provider version constrained
+[PASS] Random provider configured
+[PASS] random_pet.app_name resource declared
+[PASS] random_pet length is 2
+[PASS] random_pet separator is hyphen
+[PASS] random_string.suffix resource declared
+[PASS] random_string length is 4
+[PASS] random_string special disabled
+[PASS] random_string uppercase disabled
+[PASS] random_string lowercase enabled
+[PASS] random_string numeric enabled
+[FAIL] app_name output references resource ID
+       Hint: check the corresponding TODO in main.tf and the README.
+[FAIL] app_suffix output references resource result
+       Hint: check the corresponding TODO in main.tf and the README.
+[FAIL] resource_summary output references both resources
+       Hint: check the corresponding TODO in main.tf and the README.
+[PASS] Plan contains random_pet.app_name
+[PASS] Plan contains random_string.suffix
+[PASS] Plan includes app_name output
+[PASS] Plan includes app_suffix output
+[PASS] Plan includes resource_summary output
+
+Assertions: 18/21 passed
+[FAIL] Lab acceptance assertions
+
+----------------------------------------------
+Total: 7 | Passed: 6 | Failed: 1
+
+Failure details:
+ - Lab acceptance assertions — Review failed assertions and their hints above.
+
+RESULT: FAILED
+
