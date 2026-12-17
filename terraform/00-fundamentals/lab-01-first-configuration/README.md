@@ -18,8 +18,8 @@ Understand the Terraform configuration lifecycle and create a small local Terraf
 ## Your tasks
 
 1. Declare the Terraform CLI requirement: Terraform 1.4.0 or newer.
-2. Declare the `hashicorp/terraform` provider requirement.
-3. Configure a `terraform_data` resource named `lab`.
+2. Use the built-in `terraform_data` resource; no external provider is required.
+3. Configure a resource named `lab`.
 4. Give the resource an input value of `Terraform fundamentals`.
 5. Add an output named `lab_message` that returns the resource output value.
 6. Run the test suite and make every check pass.
@@ -52,7 +52,7 @@ terraform destroy
 
 ## Troubleshooting
 
-- **Provider initialization fails:** check network access and provider registry availability.
+- **Initialization fails:** check network access and Terraform CLI installation.
 - **Unsupported argument:** compare your resource arguments with the lab requirements.
 - **Missing output:** check the output block name and expression.
 - **Plan shows no changes:** confirm the resource is declared and not already present in state.
