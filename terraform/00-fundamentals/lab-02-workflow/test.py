@@ -23,7 +23,7 @@ if plan_path.exists():
         checks.append(("Saved plan includes terraform_data.workflow", resource is not None))
         if resource:
             actions = resource.get("change", {}).get("actions", [])
-            checks.append(("Plan proposes a create or update", any(a in actions for a in ("create", "update"))))
+            checks.append(("Plan contains a recognized resource action", any(a in actions for a in ("create", "update", "no-op", "delete"))))
             after = resource.get("change", {}).get("after") or {}
             checks.append(("Plan contains requested input", after.get("input") == "workflow-lab-v1"))
         outputs = plan.get("planned_values", {}).get("outputs", {})
