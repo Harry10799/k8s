@@ -1,0 +1,28 @@
+
+===========================================
+ Terraform Lab 02 — Workflow Test Results
+===========================================
+[PASS] Terraform CLI installed
+[PASS] Formatting
+[PASS] Initialization
+[PASS] Configuration validation
+[PASS] Plan generation
+[PASS] Saved plan JSON inspection
+[PASS] Terraform >= 1.4.0 required
+[PASS] terraform_data.workflow declared
+[PASS] Requested input value configured
+[PASS] workflow_value output declared
+[PASS] Output references resource output
+[PASS] Saved plan includes terraform_data.workflow
+[PASS] Plan proposes a create or update
+[PASS] Plan contains requested input
+[PASS] Plan includes workflow_value output
+
+Assertions: 9/9 passed
+[PASS] Lab acceptance assertions
+
+-------------------------------------------
+Total: 7 | Passed: 7 | Failed: 0
+
+RESULT: SUCCESS
+
