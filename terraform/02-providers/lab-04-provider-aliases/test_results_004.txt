@@ -1,0 +1,34 @@
+
+==============================================
+ Terraform Lab 04 — Provider Alias Test Results
+==============================================
+[PASS] Terraform CLI installed
+[PASS] Formatting
+[PASS] Provider initialization
+[PASS] Configuration validation
+[PASS] Plan generation
+[PASS] Saved plan JSON
+[PASS] Terraform >= 1.4.0 required
+[PASS] hashicorp/random provider declared
+[PASS] Random provider version constrained
+[PASS] Primary provider alias configured
+[PASS] Secondary provider alias configured
+[PASS] Primary resource uses random.primary
+[PASS] Secondary resource uses random.secondary
+[PASS] Primary resource length is 2
+[PASS] Secondary resource length is 3
+[PASS] Both resources use hyphen separator
+[PASS] Both outputs reference correct IDs
+[PASS] Plan contains random_pet.primary
+[PASS] Plan contains random_pet.secondary
+[PASS] Plan includes primary_name output
+[PASS] Plan includes secondary_name output
+
+Assertions: 15/15 passed
+[PASS] Lab acceptance assertions
+
+----------------------------------------------
+Total: 7 | Passed: 7 | Failed: 0
+
+RESULT: SUCCESS
+
