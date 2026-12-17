@@ -14,7 +14,7 @@
 [PASS] workflow_value output declared
 [PASS] Output references resource output
 [PASS] Saved plan includes terraform_data.workflow
-[PASS] Plan proposes a create or update
+[PASS] Plan contains a recognized resource action
 [PASS] Plan contains requested input
 [PASS] Plan includes workflow_value output
 
